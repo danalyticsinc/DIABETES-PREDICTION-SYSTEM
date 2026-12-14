@@ -1,0 +1,11 @@
+patient_id,name,glucose,bmi,age,blood_pressure,insulin,outcome
+PAT01,Ramesh Gupta,148.0,33.6,50,72.0,0.0,1
+PAT02,Sunita Sharma,85.0,26.6,31,66.0,0.0,0
+PAT03,Harish Patel,183.0,23.3,32,64.0,0.0,1
+PAT04,Geeta Rao,89.0,28.1,21,66.0,94.0,0
+PAT05,Anil Kapoor,137.0,43.1,33,40.0,168.0,1
+PAT06,Kavita Nair,116.0,25.6,30,74.0,0.0,0
+PAT07,Vikas Mehra,78.0,31.0,26,50.0,88.0,1
+PAT08,Rekha Verma,115.0,35.3,29,72.0,0.0,0
+PAT09,Deepak Chawla,197.0,30.5,53,70.0,543.0,1
+PAT10,Manju Joshi,110.0,26.0,22,92.0,0.0,0
