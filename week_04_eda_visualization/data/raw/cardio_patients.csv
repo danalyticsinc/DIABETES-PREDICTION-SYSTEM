@@ -1,0 +1,11 @@
+patient_id,name,age,sex,chest_pain_type,resting_bp,cholesterol,max_hr,heart_risk
+CP01,Rajesh Khanna,63,Male,Typical Angina,145,233,150,1
+CP02,Sita Devi,37,Female,Non-Anginal,130,250,187,0
+CP03,Govind Menon,41,Male,Atypical Angina,130,204,172,0
+CP04,Mohanlal S,56,Male,Typical Angina,120,236,178,1
+CP05,Lakshmi Bai,57,Female,Asymptomatic,120,354,163,1
+CP06,Arun Jaitley,57,Male,Typical Angina,140,192,148,1
+CP07,Hema Malini,56,Female,Atypical Angina,140,294,153,0
+CP08,Kamal Haasan,44,Male,Atypical Angina,120,263,173,0
+CP09,Sridevi K,52,Female,Typical Angina,172,199,162,1
+CP10,Nagarjuna A,54,Male,Typical Angina,140,239,160,1
